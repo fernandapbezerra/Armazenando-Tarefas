@@ -1,0 +1,50 @@
+body{
+    background-color: #F4F4F4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Altura do elemento, quando temos vh, siginifca que estamos dando um tamanho pro elmento que corresponde a uma
+    porcentagem da tela*/
+}
+#caixa{
+    background-color: #FFFFFF; /* cor de fundo da caixinha*/
+    width: 350px;
+    padding: 20px;
+    border: 1px solid #CCCCCC;
+    border-radius: 10px;
+}
+#input-tarefa{
+    width: 70%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #CCCCCC;
+}
+#botao-adicionar{
+    padding: 10px;
+    cursor: pointer; /* Transforma o cursor do mouse em maozinha*/
+    border: 1px solid #CCCCCC;
+    border-radius: 5px;
+    background-color: #059905;
+    color: #FFFFFF;
+}
+#titulo{
+    text-align: center;
+}
+.botao-remover{
+    border: none;
+    background-color: none;
+    cursor: pointer;
+}
+li{
+    list-style: none; /* Remove os estilo da lista ( remove asbolinhas ) */
+    background-color: #EEEEEE;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 10px; /* margem na base do elemento */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#lista-tarefas{
+    padding: 0;
+}
